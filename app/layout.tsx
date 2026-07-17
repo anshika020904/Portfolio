@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    "https://your-portfolio.vercel.app"
+    "https://anshikadwivedi.vercel.app"
   ),
 
   title: {
